@@ -1,0 +1,31 @@
+
+name: elparadisogonzalo
+base: core24
+version: '1.0'
+summary: El Paradiso Gonzalo application
+description: Node.js application and API.
+grade: devel
+confinement: strict
+
+platforms:
+  amd64:
+    build-on: amd64
+    build-for: amd64
+
+parts:
+  app:
+    plugin: npm
+    source: ..
+    npm-node-version: '22'
+    npm-include-node: true
+    build-packages:
+      - python3
+      - make
+      - g++
+
+apps:
+  elparadisogonzalo:
+    command: bin/node server.js
+    plugs:
+      - network
+      - network-bind
