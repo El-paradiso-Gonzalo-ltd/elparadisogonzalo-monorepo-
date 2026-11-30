@@ -7,3 +7,6 @@ routes = [
 
 [assets]
 directory = "./dist"
+
+[observability]
+enabled = true
