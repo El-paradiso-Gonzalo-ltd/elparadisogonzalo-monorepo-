@@ -10,11 +10,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/koagonzalo11/elparadisogonzalo-monorepo.git"
+    "url": "git+https://github.com/El-paradiso-Gonzalo-ltd/elparadisogonzalo-monorepo-.git"
   },
   "author": "Elparadisogonzalo",
   "license": "ISC",
-  "homepage": "https://elparadisogonzalo.net",
+  "homepage": "https://www.elparadisogonzalo.net",
   "dependencies": {
     "pnpm": "^12.11.2"
   },
