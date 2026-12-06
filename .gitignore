@@ -4,3 +4,14 @@ node_modules/
 *.zip
 .gradle/
 **/build/
+
+# Android and Gradle generated files
+**/.gradle/
+**/build/
+*.zip
+
+# Rust dependencies
+.cargo/registry/
+
+# Local blockchain data
+.ethereum-local/
