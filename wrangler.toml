@@ -2,7 +2,7 @@ name = "elparadisogonzalo-monorepo"
 compatibility_date = "2026-11-30"
 
 routes = [
-  { pattern = "elparadisogonzalo.net", custom_domain = true }
+  { pattern = "www.elparadisogonzalo.net", custom_domain = true }
 ]
 
 [assets]
