@@ -5,9 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b12">
   <meta name="description" content="El Paradiso Gonzalo — your gateway to a more open, connected Web3. Explore, connect, and manage your on-chain world.">
+  <link rel="canonical" href="https://www.elparadisogonzalo.net/">
   <meta property="og:title" content="El Paradiso Gonzalo — The Web3 Gateway">
   <meta property="og:description" content="One elegant gateway to your on-chain world.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.elparadisogonzalo.net/">
+  <meta property="og:site_name" content="El Paradiso Gonzalo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="El Paradiso Gonzalo — The Web3 Gateway">
+  <meta name="twitter:description" content="One elegant gateway to your on-chain world.">
   <title>El Paradiso Gonzalo — The Web3 Gateway</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +33,7 @@
     @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;padding:20px 24px;background:#0d111b;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.navlinks.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:68px;gap:10px}.hero-art{min-height:350px}.grid{grid-template-columns:repeat(2,1fr)}.dash-grid{grid-template-columns:1fr}.dash-side{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.cta{align-items:start;flex-direction:column}}
     @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.nav{height:68px}.navlinks{top:68px}.brand{font-size:13px}.navright .btn{padding:9px 12px;font-size:10px}.hero{padding:58px 0 35px}.hero p{font-size:14px}.hero-art{min-height:300px}.orb{width:245px}.float-card.one{left:0;top:8%}.float-card.two{right:0;bottom:7%}.section{padding:55px 0}.grid,.steps{grid-template-columns:1fr}.feature{min-height:0}.dashboard{padding:15px}.dash-top{align-items:flex-start;flex-direction:column}.dash-side{grid-template-columns:1fr 1fr}.balance h3{font-size:29px}.asset-row{grid-template-columns:1.25fr .8fr .8fr;font-size:10px}.cta{padding:28px}.foot{align-items:flex-start;flex-direction:column}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+    .soundtrack{display:grid;gap:8px;max-width:360px;margin-top:24px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#ffffff08}.soundtrack label{color:var(--muted);font:10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.soundtrack audio{width:100%;height:36px}.session-action{margin-top:12px}.wallet-option[hidden],.session-action[hidden]{display:none}
   </style>
 </head>
 <body>
@@ -45,8 +52,9 @@
       <div class="pill"><span class="pulse"></span> THE NEXT CHAPTER IS ON-CHAIN</div>
       <h1>Your world.<br><span class="gradient">Without borders.</span></h1>
       <p>Welcome to El Paradiso Gonzalo — a considered gateway to the decentralized web. Discover digital assets, explore on-chain tools, and stay in control of your Web3 journey.</p>
-      <div class="hero-actions"><button class="btn primary" id="heroConnect">Connect your wallet ↗</button><a class="btn" href="#ecosystem">Explore the ecosystem ↓</a></div>
+      <div class="hero-actions"><button class="btn primary" id="heroConnect">Connect your wallet ↗</button><a class="btn" href="#ecosystem">Explore the ecosystem ↓</a><button class="btn" id="shareBtn" type="button">Share this site ↗</button></div>
       <div class="trust"><span>✳ SELF-CUSTODY FIRST</span><span>◈ ON-CHAIN READY</span><span>⌁ BUILT FOR YOU</span></div>
+      <div class="soundtrack"><label for="siteSoundtrack">El Paradiso soundtrack</label><audio id="siteSoundtrack" controls preload="none"><source src="au_uu_SzH34yR2.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio></div>
     </div>
     <div class="hero-art" aria-label="Abstract glowing digital planet illustration"><div class="orb"><span class="orbit-dot"></span></div><div class="float-card one"><span class="muted mono">YOUR KEYS</span><strong>Stay in control</strong></div><div class="float-card two"><span class="muted mono">WEB3 ACCESS</span><strong>One connected world ↗</strong></div></div>
   </section>
@@ -99,7 +107,7 @@
 <footer><div class="wrap"><div class="foot"><a class="brand" href="#home"><span class="logo">✳</span><span>EL PARADISO <span class="gradient">GONZALO</span></span></a><div class="footlinks"><a href="#ecosystem">Ecosystem</a><a href="#dashboard">Dashboard</a><a href="#faq">FAQ</a><a href="https://ethereum.org/" target="_blank" rel="noopener noreferrer">Ethereum.org ↗</a></div></div><div class="copyright">© <span id="year"></span> EL PARADISO GONZALO · BUILT FOR THE OPEN WEB</div></div></footer>
 
 <div class="modal-backdrop" id="walletModal" role="dialog" aria-modal="true" aria-labelledby="walletTitle">
-  <div class="modal"><div class="modal-head"><h3 id="walletTitle">Connect your wallet</h3><button class="close" id="closeModal" aria-label="Close">×</button></div><p class="muted" style="font-size:12px">Choose a wallet installed in this browser. Your secret recovery phrase is never requested.</p><button class="wallet-option" id="injectedWallet"><span>Browser wallet<small>MetaMask, Coinbase Wallet, and compatible wallets</small></span><span>↗</span></button><p class="wallet-status" id="walletMessage" role="status">Only connect wallets you trust.</p></div>
+  <div class="modal"><div class="modal-head"><h3 id="walletTitle">Sign in with your wallet</h3><button class="close" id="closeModal" aria-label="Close">×</button></div><p class="muted" style="font-size:12px">Connect a browser wallet to view your public account and balance. This static site has no server-side identity or account authentication; it never asks for your password, recovery phrase, or private key.</p><button class="wallet-option" id="injectedWallet"><span>Browser wallet<small>MetaMask, Coinbase Wallet, and compatible wallets</small></span><span>↗</span></button><button class="btn session-action" id="signOutBtn" hidden>Sign out on this device</button><p class="wallet-status" id="walletMessage" role="status">Only connect wallets you trust.</p></div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script>
@@ -107,7 +115,7 @@
   "use strict";
   const $ = (id) => document.getElementById(id);
   const modal = $("walletModal"), toast = $("toast");
-  let account = null, provider = null, toastTimer;
+  let account = null, provider = null, siteSession = false, toastTimer;
   $("year").textContent = new Date().getFullYear();
 
   function notify(message) {
@@ -115,9 +123,39 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
   }
   function shortAddress(value) { return value ? value.slice(0,6) + "…" + value.slice(-4) : "Not connected"; }
-  function openModal() { modal.classList.add("show"); $("walletMessage").textContent = "Only connect wallets you trust."; }
+  function openModal() {
+    modal.classList.add("show");
+    $("walletMessage").textContent = siteSession ? `Signed in on this device as ${shortAddress(account)}.` : "Only connect wallets you trust.";
+    $("injectedWallet").hidden = siteSession;
+    $("signOutBtn").hidden = !siteSession;
+  }
   function closeModal() { modal.classList.remove("show"); }
   ["connectBtn","heroConnect","dashConnect","ctaConnect"].forEach(id => $(id).addEventListener("click", openModal));
+  $("shareBtn").addEventListener("click", async () => {
+    const shareData = {
+      title: document.title,
+      text: "Explore El Paradiso Gonzalo — a gateway to your Web3 journey.",
+      url: document.querySelector('link[rel="canonical"]').href
+    };
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData);
+      } catch (err) {
+        if (err.name !== "AbortError") {
+          console.error("Site sharing failed:", err);
+          notify("Unable to share this site");
+        }
+      }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(shareData.url);
+      notify("Site link copied");
+    } catch (err) {
+      console.error("Copying the site link failed:", err);
+      notify("Sharing isn't available in this browser");
+    }
+  });
   $("closeModal").addEventListener("click", closeModal);
   modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
@@ -133,6 +171,7 @@
       if (!accounts || !accounts.length) throw new Error("No account was returned.");
       provider = window.ethereum;
       account = accounts[0];
+      siteSession = true;
       closeModal();
       await refreshWallet();
       notify("Wallet connected");
@@ -165,12 +204,36 @@
       $("connectBtn").textContent = shortAddress(account);
       $("dashConnect").textContent = "Connected";
       $("copyAddress").disabled = false;
+      $("walletMessage").textContent = `Signed in on this device as ${shortAddress(account)}.`;
     } catch (err) {
       notify("Unable to read wallet data");
       console.error("Wallet refresh failed:", err);
     }
   }
+  function clearWalletSession() {
+    account = null;
+    provider = null;
+    siteSession = false;
+    $("networkName").textContent = "WALLET NOT CONNECTED";
+    $("assetSymbol").textContent = "—";
+    $("balanceValue").textContent = "Connect wallet";
+    $("addressValue").textContent = "Your wallet address will appear here";
+    $("accountState").textContent = "Not connected";
+    $("chainState").textContent = "Awaiting wallet";
+    $("assetAmount").textContent = "—";
+    $("assetNetwork").textContent = "—";
+    $("connectBtn").textContent = "Connect wallet";
+    $("dashConnect").textContent = "Connect wallet";
+    $("copyAddress").disabled = true;
+    $("injectedWallet").hidden = false;
+    $("signOutBtn").hidden = true;
+  }
   $("injectedWallet").addEventListener("click", connectWallet);
+  $("signOutBtn").addEventListener("click", () => {
+    clearWalletSession();
+    $("walletMessage").textContent = "Signed out on this device. Your wallet extension remains connected.";
+    notify("Signed out on this device");
+  });
   $("copyAddress").addEventListener("click", async () => {
     if (!account) return;
     try { await navigator.clipboard.writeText(account); notify("Wallet address copied"); }
@@ -178,20 +241,14 @@
   });
   if (window.ethereum) {
     window.ethereum.on?.("accountsChanged", accounts => {
+      if (!siteSession) return;
       account = accounts && accounts.length ? accounts[0] : null;
       if (!account) {
-        provider = null;
-        $("networkName").textContent = "WALLET NOT CONNECTED";
-        $("balanceValue").textContent = "Connect wallet";
-        $("addressValue").textContent = "Your wallet address will appear here";
-        $("accountState").textContent = "Not connected";
-        $("chainState").textContent = "Awaiting wallet";
-        $("assetAmount").textContent = "—"; $("assetNetwork").textContent = "—";
-        $("connectBtn").textContent = "Connect wallet"; $("dashConnect").textContent = "Connect wallet";
-        $("copyAddress").disabled = true;
+        clearWalletSession();
+        $("walletMessage").textContent = "The wallet disconnected this site.";
       } else { refreshWallet(); }
     });
-    window.ethereum.on?.("chainChanged", () => refreshWallet());
+    window.ethereum.on?.("chainChanged", () => { if (siteSession) refreshWallet(); });
   }
   $("menuBtn").addEventListener("click", () => {
     const open = $("navlinks").classList.toggle("open");
@@ -203,7 +260,7 @@
   }));
   if (window.ethereum && window.ethereum.request) {
     window.ethereum.request({method:"eth_accounts"}).then(accounts => {
-      if (accounts && accounts.length) { provider = window.ethereum; account = accounts[0]; refreshWallet(); }
+      if (accounts && accounts.length) { provider = window.ethereum; account = accounts[0]; siteSession = true; refreshWallet(); }
     }).catch(() => {});
   }
 })();

@@ -2,10 +2,10 @@
   "name": "elparadisogonzalo-monorepo",
   "version": "3.5.0",
   "description": "",
-  "elparadisogonzalo.com": "au_uu_SzH34yR2.mp3",
+  "www.elparadisogonzalo.net": "au_uu_SzH34yR2.mp3",
   "scripts": {
-    "test": "npm install",
-    "build": "mkdir -p dist && cp -r au_uu_SzH34yR2.mp3 dist/ && cp index.html dist/",
+    "test": "npm run build && node --test",
+    "build": "mkdir -p dist app/src/main/assets/www android-native/app/src/main/assets/www && cp index.html au_uu_SzH34yR2.mp3 CNAME robots.txt sitemap.xml dist/ && cp index.html au_uu_SzH34yR2.mp3 app/src/main/assets/www/ && cp index.html au_uu_SzH34yR2.mp3 android-native/app/src/main/assets/www/",
     "deploy": "npm run build"
   },
   "repository": {
