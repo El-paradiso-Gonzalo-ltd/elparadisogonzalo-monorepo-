@@ -17,10 +17,11 @@ test("website output and Android WebView assets match the source", () => {
 test("public website includes share-preview metadata and a share control", () => {
   const html = readFileSync("dist/index.html", "utf8");
 
-  assert.match(html, /<link rel="canonical" href="https:\/\/elparadisogonzalo\.com\/">/);
-  assert.match(html, /<meta property="og:url" content="https:\/\/elparadisogonzalo\.com\/">/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/www\.elparadisogonzalo\.net\/">/);
+  assert.match(html, /<meta property="og:url" content="https:\/\/www\.elparadisogonzalo\.net\/">/);
   assert.match(html, /id="shareBtn"/);
   assert.match(html, /navigator\.share/);
-  assert.match(readFileSync("dist/robots.txt", "utf8"), /Sitemap: https:\/\/elparadisogonzalo\.com\/sitemap\.xml/);
-  assert.match(readFileSync("dist/sitemap.xml", "utf8"), /<loc>https:\/\/elparadisogonzalo\.com\/<\/loc>/);
+  assert.match(readFileSync("dist/robots.txt", "utf8"), /Sitemap: https:\/\/www\.elparadisogonzalo\.net\/sitemap\.xml/);
+  assert.match(readFileSync("dist/sitemap.xml", "utf8"), /<loc>https:\/\/www\.elparadisogonzalo\.net\/<\/loc>/);
+  assert.equal(readFileSync("dist/CNAME", "utf8").trim(), "www.elparadisogonzalo.net");
 });
