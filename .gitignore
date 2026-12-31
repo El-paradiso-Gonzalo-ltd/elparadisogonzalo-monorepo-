@@ -1,7 +1,0 @@
-node_modules/
-*.tar.gz
-*.zip
-*.png
-Assets-backup/
-downloads/
-.bash_history
