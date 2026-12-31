@@ -1,3 +1,4 @@
+# node_modules
 # Gradle distributions and build files
 *.zip
 .gradle/
