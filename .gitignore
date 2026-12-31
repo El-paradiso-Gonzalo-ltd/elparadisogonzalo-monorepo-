@@ -1,7 +1,19 @@
+# Node.js dependencies
 node_modules/
-*.tar.gz
+**/node_modules/
+
+# Gradle distributions and build files
 *.zip
-*.png
-Assets-backup/
-downloads/
-.bash_history
+.gradle/
+**/build/
+
+# Android and Gradle generated files
+**/.gradle/
+**/build/
+*.zip
+
+# Rust dependencies
+.cargo/registry/
+
+# Local blockchain data
+.ethereum-local/
