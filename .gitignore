@@ -1,7 +1,3 @@
-# Node.js dependencies
-node_modules/
-**/node_modules/
-
 # Gradle distributions and build files
 *.zip
 .gradle/
