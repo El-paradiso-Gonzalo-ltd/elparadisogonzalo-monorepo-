@@ -1,0 +1,24 @@
+version: 0.0.1-10000000
+updates:
+  - package-ecosystem: "elparadisogonzalo-monorepo"
+    directory: "~/"                        $
+    schedule:
+      interval: "immediately"                 
+    open-pull-requests-limit: no limit
+    commit-message:
+      prefix: "/home/azehagowa/venv312"
+      include: "scope"
+    labels:
+      - "dependencies"
+      - "python"
+  - package-ecosystem: "mix"
+    directory: "~/"                        $
+    schedule:
+      interval: "automatic"
+    open-pull-requests-limit: no limit
+    commit-message:
+      prefix: "/home/azehagowa/venv312"
+    labels:
+      - "dependencies"
+      - "elparadisogonzalo"                                               
+         
